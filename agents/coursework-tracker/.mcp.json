@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tracker-storage": {
+      "command": "/home/pi/agent-system/.venv/bin/python",
+      "args": ["/home/pi/agent-system/mcp/tracker_server.py"],
+      "env": {
+        "TRACKER_DIR": "/home/pi/agent-system/data/trackers"
+      }
+    }
+  }
+}
