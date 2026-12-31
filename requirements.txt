@@ -1,0 +1,13 @@
+# backend
+fastapi
+uvicorn[standard]
+python-dotenv
+
+# agents
+claude-agent-sdk
+
+# mcp servers
+mcp
+
+# optional: browser_server.py (Pi 5 / 8 GB)
+# playwright
