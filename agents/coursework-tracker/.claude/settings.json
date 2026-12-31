@@ -1,0 +1,14 @@
+{
+  "enabledMcpjsonServers": ["tracker-storage"],
+  "permissions": {
+    "allow": [
+      "mcp__tracker-storage__save_tracker",
+      "mcp__tracker-storage__read_tracker",
+      "mcp__tracker-storage__list_trackers"
+    ],
+    "deny": [
+      "mcp__tracker-storage__delete_tracker",
+      "Bash", "Edit", "Write", "NotebookEdit"
+    ]
+  }
+}

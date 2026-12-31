@@ -6,6 +6,14 @@
       "env": {
         "TRACKER_DIR": "/home/pi/agent-system/data/trackers"
       }
+    },
+    "system-health": {
+      "command": "/home/pi/agent-system/.venv/bin/python",
+      "args": ["/home/pi/agent-system/mcp/health_server.py"],
+      "env": {
+        "HEALTH_DIR": "/home/pi/agent-system/data/health",
+        "HEALTH_CONFIG": "/home/pi/agent-system/config/health.json"
+      }
     }
   }
 }

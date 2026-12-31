@@ -1,0 +1,11 @@
+{
+  "enabledMcpjsonServers": ["system-health"],
+  "permissions": {
+    "allow": [
+      "mcp__system-health__run_health_check",
+      "mcp__system-health__get_health_history",
+      "mcp__system-health__save_health_report"
+    ],
+    "deny": ["Bash", "Edit", "Write", "NotebookEdit", "WebFetch", "WebSearch"]
+  }
+}

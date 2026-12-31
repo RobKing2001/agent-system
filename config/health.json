@@ -1,0 +1,19 @@
+{
+  "hosts": [
+    {
+      "name": "pi",
+      "local": true,
+      "always_on": true,
+      "backup_paths": []
+    }
+  ],
+  "thresholds": {
+    "disk": { "warning": 80, "critical": 90 },
+    "memory": { "warning": 85, "critical": 95 },
+    "load": { "warning": 1.0, "critical": 2.0 },
+    "temperature": { "warning": 70, "critical": 80 },
+    "logins": { "warning": 20, "critical": 200 },
+    "backups": { "warning": 26, "critical": 72 },
+    "updates": { "max_list_age_days": 7 }
+  }
+}

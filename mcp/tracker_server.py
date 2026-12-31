@@ -1,5 +1,5 @@
 # tracker_server.py
-# MCP server that saves course assignment trackers as JSON files in TRACKER_DIR (default ~/trackers).
+# MCP server that saves course assignment trackers as JSON files in TRACKER_DIR (default <repo>/data/trackers).
 # Run by Claude CLI over stdio. Requires: pip install mcp  (Python 3.10+; works with mcp 1.x and 2.x)
 
 import json
@@ -15,7 +15,8 @@ except ImportError:  # mcp 1.x
     from mcp.server.fastmcp.exceptions import ToolError
 
 # Set TRACKER_DIR in the MCP config's "env" to choose where trackers are saved.
-TRACKER_DIR = os.path.expanduser(os.environ.get("TRACKER_DIR", "~/trackers"))
+_DEFAULT_DIR = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "trackers")
+TRACKER_DIR = os.path.expanduser(os.environ.get("TRACKER_DIR", _DEFAULT_DIR))
 
 mcp = Server("tracker-storage")
 
